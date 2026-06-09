@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — Stackly</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    /* ══════════════════════════════════════════════
+       STACKLY BRAND VARIABLES
+       ══════════════════════════════════════════════ */
+    :root {
+      --clr-bg: #06080f;
+      --clr-border: rgba(255,255,255,0.07);
+      --clr-accent: #f5a623;
+      --clr-accent2: #e05d2a;
+      --clr-text: #e8eaf0;
+      --clr-muted: #7c8499;
+      --clr-white: #ffffff;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ── BASE RESET ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      background: var(--clr-bg);
+      color: var(--clr-text);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      overflow-x: hidden;
+    }
+
+    /* ── LOGO FIXED POSITION ── */
+    .brand-header {
+      position: absolute;
+      top: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    .logo-img {
+      width: auto;
+      height: 40px; 
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    /* ── 404 CONTENT CONTAINER ── */
+    .error-container {
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+      margin-top: 60px;
+    }
+    
+    /* Animated Rings */
+    .err-gfx {
+      position: relative;
+      width: 280px;
+      height: 200px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .err-circle {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(245,166,35,0.12), rgba(224,93,42,0.04));
+      border: 1px solid rgba(245,166,35,0.2);
+      animation: errPulse 3s ease-in-out infinite;
+    }
+    
+    .err-circle2 {
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: rgba(245,166,35,0.02);
+      border: 1px dashed rgba(224,93,42,0.15);
+      animation: errPulse 3s ease-in-out infinite 1.5s;
+    }
+    
+    .err-num {
+      font-family: var(--font-display);
+      font-size: clamp(90px, 16vw, 130px);
+      font-weight: 800;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent2));
+      -webkit-background-clip: text; 
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -3px;
+      z-index: 3;
+    }
+
+    /* Typography */
+    .err-title {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 700;
+      color: var(--clr-white);
+      margin-bottom: 16px;
+    }
+    
+    .err-desc {
+      color: var(--clr-muted);
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    /* Buttons */
+    .err-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent2));
+      color: var(--clr-bg);
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(245,166,35,0.25);
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--clr-border);
+      color: var(--clr-white);
+      font-weight: 500;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      transition: var(--transition);
+      background: rgba(255,255,255,0.02);
+    }
+    
+    .btn-ghost:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.2);
+    }
+
+    /* Animation Keyframes */
+    @keyframes errPulse {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.06); opacity: 1; border-color: var(--clr-accent2); }
+    }
+
+    /* ── RESPONSIVE MEDIA BREAKPOINTS ── */
+    @media (max-width: 768px) {
+      .brand-header { top: 24px; }
+      .logo-img { height: 32px; }
+    }
+    
+    @media (max-width: 480px) {
+      .err-gfx { width: 220px; height: 160px; }
+      .err-circle { width: 160px; height: 160px; }
+      .err-circle2 { width: 110px; height: 110px; }
+      .err-actions { flex-direction: column; width: 100%; }
+      .err-actions a { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+ 
+
+  <main class="error-container">
+    <div class="err-gfx">
+      <div class="err-circle"></div>
+      <div class="err-circle2"></div>
+      <div class="err-num">404</div>
+    </div>
+    
+    <h1 class="err-title">Page Not Found</h1>
+    <p class="err-desc">We can't seem to find the page you're looking for. The link may be broken, or the page has moved.</p>
+    
+    <div class="err-actions">
+      <a href="index.html" class="btn-primary">
+        <i class="fa fa-house"></i> Return Home
+      </a>
+      <a href="index.html#services" class="btn-ghost">
+        Our Services
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>

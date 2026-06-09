@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly — Business Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+ 
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="navbar" id="navbar">
+  <a href="index.html" class="logo" id="logoLink">
+   <img src="assests/logo.webp" alt="Stackly logo" class="logo-img" loading="eager" />
+      
+  </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="404.html" class="nav-link" data-page="about">About</a></li>
+      <li><a href="404.html" class="nav-link" data-page="services">Services</a></li>
+      <li><a href="404.html" class="nav-link" data-page="blog">Blog</a></li>
+      <li><a href="404.html" class="nav-link" data-page="contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn-login" id="loginBtn" onclick="window.location.href='404.html'">Login</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════ MOBILE MENU ══════════════ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+      <i class="fa fa-times"></i>
+    </button>
+    <ul>
+      <li><a href="#home" class="mob-link" data-page="home">Home</a></li>
+      <li><a href="404.html" class="mob-link" data-page="about">About</a></li>
+      <li><a href="404.html" class="mob-link" data-page="services">Services</a></li>
+      <li><a href="404.html" class="mob-link" data-page="blog">Blog</a></li>
+      <li><a href="404.html" class="mob-link" data-page="contact">Contact</a></li>
+    </ul>
+    <button class="btn-login mobile-login" id="mobileLoginBtn">Login</button>
+  </div>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <!-- ══════════════ 404 PAGE ══════════════ -->
+  <div class="page-404" id="page404">
+    <div class="err-gfx">
+      <div class="err-circle"></div>
+      <div class="err-circle2"></div>
+      <div class="err-num">404</div>
+    </div>
+    <h2 class="err-title">Page Not Found</h2>
+    <p class="err-desc">The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+    <button class="btn-back-home" id="backHome"><i class="fa fa-house"></i> Back to Home</button>
+  </div>
+
+  <!-- ══════════════ MAIN SITE ══════════════ -->
+  <main id="mainSite">
+
+    <!-- ── SECTION 1: HERO ── -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="assests/office_corridor_100kb.webp" class="hero-img" loading="eager" />
+        <div class="hero-overlay"></div>
+        <div class="hero-grain"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>Business Solutions for the Modern Era
+        </div>
+        <h1 class="hero-title reveal reveal-d1">
+          We Stack <span class="gradient-text">Success</span><br/>Layer by Layer
+        </h1>
+        <p class="hero-sub reveal reveal-d2">
+          Stackly delivers cutting-edge consulting, digital strategy, and enterprise solutions that transform how businesses grow, compete, and lead.
+        </p>
+        <div class="hero-ctas reveal reveal-d3">
+          <a href="#services-section" class="btn-primary">Explore Services <i class="fa fa-arrow-right"></i></a>
+          <a href="#about-section" class="btn-ghost">Our Story</a>
+        </div>
+        <div class="hero-stats reveal reveal-d4">
+          <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Clients Served</p></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-num" data-target="98">0</span><span>%</span><p>Success Rate</p></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><p>Years Experience</p></div>
+        </div>
+      </div>
+     
+    </section>
+
+    <!-- ── SECTION 2: MARQUEE TICKER ── -->
+    <section class="ticker-section">
+      <div class="ticker-track">
+        <div class="ticker-inner">
+          <span>Business Strategy</span><span class="ticker-dot">✦</span>
+          <span>Digital Transformation</span><span class="ticker-dot">✦</span>
+          <span>Enterprise Solutions</span><span class="ticker-dot">✦</span>
+          <span>Cloud Architecture</span><span class="ticker-dot">✦</span>
+          <span>Data Analytics</span><span class="ticker-dot">✦</span>
+          <span>Growth Consulting</span><span class="ticker-dot">✦</span>
+          <span>AI Integration</span><span class="ticker-dot">✦</span>
+          <span>Business Strategy</span><span class="ticker-dot">✦</span>
+          <span>Digital Transformation</span><span class="ticker-dot">✦</span>
+          <span>Enterprise Solutions</span><span class="ticker-dot">✦</span>
+          <span>Cloud Architecture</span><span class="ticker-dot">✦</span>
+          <span>Data Analytics</span><span class="ticker-dot">✦</span>
+          <span>Growth Consulting</span><span class="ticker-dot">✦</span>
+          <span>AI Integration</span><span class="ticker-dot">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: ABOUT ── -->
+    <section class="about-section" id="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-images">
+            <div class="ab-img-main reveal-left">
+              <img src="assests/business_highfive_under_100kb.webp" alt="Team collaboration" loading="lazy"/>
+            </div>
+            <div class="ab-img-accent reveal-right">
+              <img src="assests/business strategy.webp" alt="Strategy meeting" loading="lazy"/>
+              <div class="ab-badge-float">
+                <i class="fa fa-trophy"></i>
+                <span>#1 Rated<br/>Consulting Firm</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text reveal-right">
+            <p class="section-label">Who We Are</p>
+            <h2 class="section-title">Empowering Businesses to Reach Their Full Potential</h2>
+            <p class="about-body">Founded in 2009, Stackly has helped over 500 organizations worldwide accelerate growth, streamline operations, and build sustainable competitive advantages. Our multi-disciplinary team brings together experts in strategy, technology, finance, and design.</p>
+            <div class="about-pillars">
+              <div class="pillar">
+                <div class="pillar-icon"><i class="fa fa-lightbulb"></i></div>
+                <div><h4>Innovation-First</h4><p>We challenge assumptions and build for tomorrow.</p></div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon"><i class="fa fa-handshake"></i></div>
+                <div><h4>Partner Mindset</h4><p>Your goals become our goals—always.</p></div>
+              </div>
+            </div>
+            <a href="404.html" class="btn-primary" data-page="about">Learn More About Us <i class="fa fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: SERVICES ── -->
+    <section class="services-section" id="services-section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">What We Do</p>
+          <h2 class="section-title">Solutions Built to Scale</h2>
+          <p class="section-sub">From strategy to execution, we cover every dimension of your business growth.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal" style="--d:0s">
+            <div class="svc-icon-wrap"><i class="fa fa-chart-line"></i></div>
+            <h3>Business Strategy</h3>
+            <p>Crafting roadmaps that align your vision with market opportunities and drive sustainable growth.</p>
+            <a href="404.html" class="svc-link" data-page="services">Explore <i class="fa fa-arrow-right"></i></a>
+            <img src="assests/strategic.webp" alt="B">
+          </div>
+          <div class="service-card reveal" style="--d:0.1s">
+            <div class="svc-icon-wrap"><i class="fa fa-cloud"></i></div>
+            <h3>Cloud & Infrastructure</h3>
+            <p>Modern cloud architecture, migration strategies, and DevOps frameworks for resilient operations.</p>
+            <a href="#" class="svc-link" data-page="services">Explore <i class="fa fa-arrow-right"></i></a>
+            <img src="assests/Cloud_and_infrastructure_100kb.jpg" alt="cloud">
+          </div>
+          <div class="service-card reveal" style="--d:0.2s">
+            <div class="svc-icon-wrap"><i class="fa fa-robot"></i></div>
+            <h3>AI & Automation</h3>
+            <p>Embedding intelligence into your workflows to eliminate friction and accelerate decision-making.</p>
+            <a href="#" class="svc-link" data-page="services">Explore <i class="fa fa-arrow-right"></i></a>
+        <img src="assests/AI_new.webp" alt="AI">
+    </div>
+          <div class="service-card reveal" style="--d:0.3s">
+            <div class="svc-icon-wrap"><i class="fa fa-database"></i></div>
+            <h3>Data Analytics</h3>
+            <p>Transforming raw data into actionable intelligence with dashboards, models, and BI solutions.</p>
+            <a href="404.html" class="svc-link" data-page="services">Explore <i class="fa fa-arrow-right"></i></a>
+            <img src="assests/data.webp" alt="">
+          </div>
+          <div class="service-card reveal" style="--d:0.4s">
+            <div class="svc-icon-wrap"><i class="fa fa-shield-halved"></i></div>
+            <h3>Cybersecurity</h3>
+            <p>Comprehensive security audits, compliance frameworks, and incident response planning.</p>
+            <a href="404.html" class="svc-link" data-page="services">Explore <i class="fa fa-arrow-right"></i></a>
+        <img src="assests/Cyber.webp" alt=""></div>
+          <div class="service-card reveal" style="--d:0.5s">
+            <div class="svc-icon-wrap"><i class="fa fa-bullhorn"></i></div>
+            <h3>Digital Marketing</h3>
+            <p>Full-funnel campaigns, SEO mastery, and brand positioning that converts audiences into advocates.</p>
+            <a href="404.html" class="svc-link" data-page="services">Explore <i class="fa fa-arrow-right"></i></a>
+        <img src="assests/Digital.webp" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: STATS BAND ── -->
+    <section class="stats-band">
+      <div class="stats-band-bg">
+        <img src="assests/skyscrapers_100kb.webp" alt="City skyline business" loading="lazy"/>
+        <div class="stats-band-overlay"></div>
+      </div>
+      <div class="container stats-band-inner">
+        <div class="band-stat reveal">
+          <span class="band-num" data-target="500">0</span><span>+</span>
+          <p>Global Clients</p>
+        </div>
+        <div class="band-stat reveal reveal-d1">
+          <span class="band-num" data-target="120">0</span><span>+</span>
+          <p>Team Experts</p>
+        </div>
+        <div class="band-stat reveal reveal-d2">
+          <span class="band-num" data-target="40">0</span><span>+</span>
+          <p>Countries Reached</p>
+        </div>
+        <div class="band-stat reveal reveal-d3">
+          <span class="band-num" data-target="98">0</span><span>%</span>
+          <p>Client Retention</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: HOW IT WORKS / PROCESS ── -->
+    <section class="process-section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">Our Process</p>
+          <h2 class="section-title">From Vision to Victory</h2>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h3>Discovery & Audit</h3>
+              <p>We dive deep into your business model, challenges, and goals through structured interviews and data analysis.</p>
+            </div>
+          </div>
+          <div class="process-arrow"><i class="fa fa-arrow-right"></i></div>
+          <div class="process-step reveal reveal-d1">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h3>Strategy Design</h3>
+              <p>Our experts craft a tailored roadmap with clear milestones, KPIs, and resource allocation.</p>
+            </div>
+          </div>
+          <div class="process-arrow"><i class="fa fa-arrow-right"></i></div>
+          <div class="process-step reveal reveal-d2">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h3>Execution & Build</h3>
+              <p>We implement solutions alongside your team with agile sprints and continuous feedback loops.</p>
+            </div>
+          </div>
+          <div class="process-arrow"><i class="fa fa-arrow-right"></i></div>
+          <div class="process-step reveal reveal-d3">
+            <div class="step-num">04</div>
+            <div class="step-content">
+              <h3>Optimize & Scale</h3>
+              <p>Post-launch, we monitor metrics and iterate rapidly to maximize ROI and long-term impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 7: TEAM ── -->
+    <section class="team-section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">The People</p>
+          <h2 class="section-title">Meet the Minds Behind Stackly</h2>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-img-wrap">
+              <img src="assests/Marcus_compressed.webp" alt="CEO Marcus Reed" loading="lazy"/>
+              <div class="team-socialse">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <h4>Marcus Reed</h4>
+            <p>Chief Executive Officer</p>
+          </div>
+          <div class="team-card reveal reveal-d1">
+            <div class="team-img-wrap">
+              <img src="assests/shopia.webp" alt="COO Sophia Chen" loading="lazy"/>
+              <div class="team-socials">
+                <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <h4>Sophia Chen</h4>
+            <p>Chief Operations Officer</p>
+          </div>
+          <div class="team-card reveal reveal-d2">
+            <div class="team-img-wrap">
+              <img src="assests/david.1.webp" alt="CTO David Park" loading="lazy"/>
+              <div class="team-socials">
+                <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <h4>David Park</h4>
+            <p>Chief Technology Officer</p>
+          </div>
+          <div class="team-card reveal reveal-d3">
+            <div class="team-img-wrap">
+              <img src="assests/patel.webp" alt="CMO Aisha Patel" loading="lazy"/>
+              <div class="team-socials">
+                <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+            <h4>Aisha Patel</h4>
+            <p>Chief Marketing Officer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: TESTIMONIALS ── -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">Client Stories</p>
+          <h2 class="section-title">Words From Our Partners</h2>
+        </div>
+        <div class="testimonials-track-wrap">
+          <div class="testimonials-track" id="testimonialsTrack">
+            <div class="testi-card">
+              <div class="testi-stars">★★★★★</div>
+              <p>"Stackly completely transformed our digital presence. Within 6 months, our revenue grew by 340%. Their team is exceptional."</p>
+              <div class="testi-author">
+                <img src="assests/james.webp" alt="James Wilson" loading="lazy"/>
+                <div><strong>James Wilson</strong><span>CEO, NovaTech Inc.</span></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-stars">★★★★★</div>
+              <p>"The AI automation suite Stackly built for us eliminated 60% of our manual processes. The ROI in year one was extraordinary."</p>
+              <div class="testi-author">
+                <img src="assests/sharma.webp" alt="Priya Sharma" loading="lazy"/>
+                <div><strong>Priya Sharma</strong><span>Director, FinEdge Solutions</span></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-stars">★★★★★</div>
+              <p>"Best business consultants we've worked with. They don't just advise—they build alongside you and care deeply about results."</p>
+              <div class="testi-author">
+                <img src="assests/robert.webp" alt="Robert Kim" loading="lazy"/>
+                <div><strong>Robert Kim</strong><span>Founder, GreenScale Labs</span></div>
+              </div>
+            </div>
+            <div class="testi-card">
+              <div class="testi-stars">★★★★★</div>
+              <p>"Stackly's data analytics platform gave us real-time insights we never had before. Our decision-making speed tripled."</p>
+              <div class="testi-author">
+                <img src="assests/emma.webp" alt="Emma Laurent" loading="lazy"/>
+                <div><strong>Emma Laurent</strong><span>VP Strategy, Meridian Group</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" id="testiPrev"><i class="fa fa-chevron-left"></i></button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext"><i class="fa fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 9: BLOG PREVIEW ── -->
+    <section class="blog-section">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">Insights</p>
+          <h2 class="section-title">From Our Thought Leaders</h2>
+        </div>
+        <div class="blog-grid">
+          <div class="blog-card reveal">
+            <div class="blog-img">
+              <img src="assests/testimony-1.webp" alt="AI business trends" loading="lazy"/>
+              <span class="blog-tag">AI & Tech</span>
+            </div>
+            <div class="blog-body">
+              <p class="blog-date"><i class="fa fa-calendar"></i> May 20, 2025</p>
+              <h3>How AI Is Rewriting the Rules of Enterprise Operations</h3>
+              <a href="404.html" class="svc-link" data-page="blog">Read Article <i class="fa fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="blog-card reveal reveal-d1">
+            <div class="blog-img">
+              <img src="assests/testimony-2.webp" alt="Data strategy" loading="lazy"/>
+              <span class="blog-tag">Strategy</span>
+            </div>
+            <div class="blog-body">
+              <p class="blog-date"><i class="fa fa-calendar"></i> Apr 14, 2025</p>
+              <h3>5 Data-Driven Strategies That Separate Market Leaders From Followers</h3>
+              <a href="404.html" class="svc-link" data-page="blog">Read Article <i class="fa fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="blog-card reveal reveal-d2">
+            <div class="blog-img">
+              <img src="assests/testimony-3.webp" alt="Cloud computing" loading="lazy"/>
+              <span class="blog-tag">Cloud</span>
+            </div>
+            <div class="blog-body">
+              <p class="blog-date"><i class="fa fa-calendar"></i> Mar 5, 2025</p>
+              <h3>The Cloud Migration Playbook: Lessons From 100+ Enterprise Moves</h3>
+              <a href="404.html" class="svc-link" data-page="blog">Read Article <i class="fa fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 10: CTA BANNER ── -->
+    <section class="cta-section">
+      <div class="cta-bg">
+        <img src="assests/team,,.webp" alt="Business meeting strategy" loading="lazy"/>
+        <div class="cta-overlay"></div>
+      </div>
+      <div class="container cta-inner reveal">
+        <h2>Ready to Redefine What's Possible?</h2>
+        <p>Book a free 30-minute strategy call with our senior consultants. No commitment, just clarity.</p>
+        <a href="#" class="btn-primary btn-large" data-page="contact">Schedule a Call <i class="fa fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer" id="mainFooter">
+    <div class="footer-top">
+      <div class="container footer-top-inner">
+        <div class="footer-brand">
+          <a href="#home" class="logo footer-logo">
+            <div class="logo-icon"><span class="logo-s">S</span></div>
+            <span class="logo-text">stackly</span>
+          </a>
+          <p>Building tomorrow's businesses today. We stack success, one layer at a time.</p>
+          <div class="footer-socials">
+            <a href="404.html" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="404.html" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="404.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col-group">
+          <!-- Company -->
+          <div class="footer-col">
+            <button class="footer-col-toggle" aria-expanded="true">
+              Company <i class="fa fa-chevron-down"></i>
+            </button>
+            <ul class="footer-links expanded">
+              <li><a href="404.html" data-page="about">About Us</a></li>
+              <li><a href="404.html" data-page="about">Leadership</a></li>
+              <li><a href="404.html" data-page="about">Careers</a></li>
+              <li><a href="404.html" data-page="about">Press & Media</a></li>
+              <li><a href="404.html" data-page="about">Partners</a></li>
+            </ul>
+          </div>
+          <!-- Services -->
+          <div class="footer-col">
+            <button class="footer-col-toggle" aria-expanded="false">
+              Services <i class="fa fa-chevron-down"></i>
+            </button>
+            <ul class="footer-links">
+              <li><a href="404.html" data-page="services">Business Strategy</a></li>
+              <li><a href="404.html" data-page="services">Cloud Solutions</a></li>
+              <li><a href="404.html" data-page="services">AI & Automation</a></li>
+              <li><a href="404.html" data-page="services">Data Analytics</a></li>
+              <li><a href="404.html" data-page="services">Cybersecurity</a></li>
+            </ul>
+          </div>
+          <!-- Resources -->
+          <div class="footer-col">
+            <button class="footer-col-toggle" aria-expanded="false">
+              Resources <i class="fa fa-chevron-down"></i>
+            </button>
+            <ul class="footer-links">
+              <li><a href="404.html" data-page="blog">Blog & Insights</a></li>
+              <li><a href="404.html" data-page="blog">Case Studies</a></li>
+              <li><a href="404.html" data-page="blog">Whitepapers</a></li>
+              <li><a href="404.html" data-page="blog">Webinars</a></li>
+              <li><a href="404.html" data-page="blog">Newsletter</a></li>
+            </ul>
+          </div>
+          <!-- Contact -->
+          <div class="footer-col">
+            <button class="footer-col-toggle" aria-expanded="false">
+              Contact <i class="fa fa-chevron-down"></i>
+            </button>
+            <ul class="footer-links footer-contact-list">
+              <li><i class="fa fa-location-dot"></i> 42 Innovation Drive,<br/>Suite 800, San Francisco,<br/>CA 94105, USA</li>
+              <li><i class="fa fa-phone"></i> <a href="tel:+14155550100">+1 (415) 555-0100</a></li>
+              <li><i class="fa fa-envelope"></i> <a href="mailto:hello@stackly.com">hello@stackly.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 Stackly Business Solutions Inc. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="404.html" data-page="about">Privacy Policy</a>
+          <a href="404.html" data-page="about">Terms of Service</a>
+          <a href="404.html" data-page="about">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
